@@ -1,0 +1,44 @@
+[
+    {
+        "category": "Frutas",
+        "price": "R$ 1",
+        "stocked": false,
+        "name": "Maçã"
+    },
+    {
+        "category": "Frutas",
+        "price": "R$ 5",
+        "stocked": false,
+        "name": "Melancia"
+    },
+    {
+        "category": "Frutas",
+        "price": "R$ 3",
+        "stocked": true,
+        "name": "Manga"
+    },
+    {
+        "category": "Vegetal",
+        "price": "R$ 20",
+        "stocked": true,
+        "name": "Espinafre"
+    },
+    {
+        "category": "Vegetal",
+        "price": "R$ 15",
+        "stocked": false,
+        "name": "Ervilha"
+    },
+    {
+        "category": "Açougue",
+        "price": "R$ 45",
+        "stocked": true,
+        "name": "Contra-filé"
+    },
+    {
+        "category": "Açougue",
+        "price": "R$ 35",
+        "stocked": true,
+        "name": "Picanha"
+    }
+]
